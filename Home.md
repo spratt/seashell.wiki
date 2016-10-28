@@ -11,3 +11,10 @@
 9. Edit the config, set value of `ssh-key` to `/usr/local/etc/seashell_keys/seashell_prv.pem`
 9. Edit the config, set value of `ssh-cert` to `/usr/local/etc/seashell_keys/seashell_pub.pem`
 9. Edit the config, set value of `host` to `("localhost")`
+
+`seashell_config.rkt`:
+```
+((ssl-key "/usr/local/etc/seashell_keys/seashell_prv.pem")
+ (ssl-cert "/usr/local/etc/seashell_keys/seashell_pub.pem")
+ (host ("localhost")))
+```
