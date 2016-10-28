@@ -16,7 +16,8 @@
 14. `sudo a2enmod cgi`
 15. Edit `/etc/apache2/conf-available/serve-cgi-bin.conf` and `/etc/apache2/sites-enabled/000-default.conf` as shown below.
 16. `service apache2 restart`
-
+17. Go to `https://localhost/frontend/index.html` and add a security exception for the site.
+18. (ON FIREFOX) Login will still fail, because it uses a websocket on a random high port.  You'll need to go to watch the browser console and figure out which port it's using, then go to `https://localhost:PORTGOESHERE` and add ANOTHER security exception for that port.
 
 
 `seashell_config.rkt`:
