@@ -1,2 +1,3 @@
-- Assignment->New Question should select the input so the user can immediately type the new question name
+- [Assignment->New Question] should select the input so the user can immediately type the new question name
+- [Assignment->Duplicate Assignment] should duplicate an assignment
 - Creating a new file should switch to that file
