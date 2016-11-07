@@ -1,1 +1,2 @@
 - Assignment->New Question should select the input so the user can immediately type the new question name
+- Creating a new file should switch to that file
