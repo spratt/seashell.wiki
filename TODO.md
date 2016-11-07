@@ -1,0 +1,1 @@
+- Assignment->New Question should select the input so the user can immediately type the new question name
